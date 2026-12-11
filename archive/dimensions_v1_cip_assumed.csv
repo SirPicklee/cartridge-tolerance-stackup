@@ -1,0 +1,23 @@
+part,dim_id,description,nominal_mm,lower_dev_mm,upper_dev_mm,source,note
+fisek,HS,Headspace (taban - omuz datum cap 11.531),41.50,-0.18,0.00,SAAMI Z299.4 308 WIN,datum capi 11.531 mm
+fisek,L3,Kovan boyu,51.18,-0.51,0.00,SAAMI Z299.4 / CIP 308 Win L3,
+fisek,L6,Toplam fisek boyu (COAL),71.12,-7.87,0.25,SAAMI min 63.25 / max 71.37; CIP max 71.12,aralik olarak verilmis
+fisek,L1,Govde sonu (omuz baslangici),39.62,-0.20,0.00,CIP 308 Win TAB I,
+fisek,L2,Boyun baslangici,43.48,-0.20,0.00,CIP 308 Win TAB I,
+fisek,P1,Govde capi (taban),11.96,-0.20,0.00,CIP max + SAAMI govde cap tol.,
+fisek,P2,Govde capi (omuz),11.53,-0.20,0.00,CIP 308 Win TAB I,
+fisek,H1,Boyun capi (arka),8.72,-0.15,0.00,CIP max,TOLERANS VARSAYIM - dogrulanacak
+fisek,H2,Boyun capi (agiz),8.72,-0.15,0.00,CIP max,TOLERANS VARSAYIM - dogrulanacak
+fisek,R1,Tirnak capi,12.01,-0.20,0.00,CIP max,TOLERANS VARSAYIM - dogrulanacak
+fisek,E,Tirnak kalinligi,1.37,-0.25,0.00,CIP max,TOLERANS VARSAYIM - dogrulanacak
+fisek,G1,Mermi capi,7.85,-0.05,0.00,CIP max,TOLERANS VARSAYIM - dogrulanacak
+yatak,HS,Headspace (SAAMI ticari),41.40,0.00,0.26,SAAMI Z299.4 308 WIN,min 41.40 / max 41.66; NATO yatagi farkli (TODO)
+yatak,L3,Kovan bolmesi boyu,51.44,0.00,0.38,CIP min + SAAMI uzunluk tol.,
+yatak,L1,Govde sonu,39.48,0.00,0.38,CIP chamber mini,
+yatak,L2,Boyun baslangici,43.28,0.00,0.38,CIP chamber mini,
+yatak,P1,Govde capi (taban),11.99,0.00,0.05,CIP min + SAAMI cap tol.,
+yatak,P2,Govde capi (omuz),11.56,0.00,0.05,CIP min + SAAMI cap tol.,
+yatak,H1,Boyun capi (arka),8.79,0.00,0.05,CIP min + SAAMI cap tol.,
+yatak,H2,Boyun capi (on),8.74,0.00,0.05,CIP min + SAAMI cap tol.,
+yatak,R1,Kilit yuzu capi,12.03,0.00,0.05,CIP min + SAAMI cap tol.,
+yatak,G1,Gecis konisi baslangic capi,7.87,0.00,0.05,CIP min + SAAMI cap tol.,

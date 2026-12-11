@@ -1,0 +1,19 @@
+// 7.62x51 / .308 Win case - outer envelope at maximum cartridge (MMC)
+// Source: SAAMI Z299.4, 308 WIN cartridge drawing (rev. 06/03/2022)
+// Import in NX: Tools > Expressions > Import Expressions (choose "Replace existing")
+// Linear dims are measured from the case head along the axis.
+[mm]case_L3=51.18
+[mm]case_HS=41.50
+[mm]case_datum_D=10.16
+[mm]case_x_body_ref=5.08
+[mm]case_P1=11.946
+[mm]case_x_shoulder=39.62
+[mm]case_P2=11.531
+[mm]case_x_neck=43.475
+[mm]case_H=8.725
+[degrees]case_shoulder_half_angle=20
+[mm]case_R1=12.01
+[mm]case_E_rim=1.37
+[mm]case_groove_D=10.39
+[mm]case_x_body_start=3.85
+[mm]case_r_body_shoulder=0.76

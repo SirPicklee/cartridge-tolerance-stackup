@@ -1,0 +1,13 @@
+point,x_mm,r_mm,description,source,status
+A,0.000,0.000,Axis at case head,-,ok
+B,0.000,6.005,Rim outer edge at head (R1/2),SAAMI .473 (12.01),ok
+C,1.370,6.005,Rim front face (rim thickness E),SAAMI .054 (1.37),ok
+D,1.370,5.195,Groove bottom start (groove D/2),SAAMI .409 (10.39),simplified: rim bevel omitted - detail in step 2
+E,2.780,5.195,Groove bottom end,estimated from drawing (.055 / 1.40),VERIFY on drawing
+F,3.850,5.980,Body start (end of groove ramp),CIP E=3.85; r extrapolated from body taper,VERIFY on drawing
+G,5.080,5.973,Body diameter reference (P1/2 at .200 B),SAAMI .4703 (11.946) at .200 (5.08),ok
+H,39.620,5.766,Shoulder start (P2/2),SAAMI .4540 (11.531) at 1.5598 (39.620),ok
+I,43.475,4.363,Neck start (H/2) - end of 20 deg shoulder,SAAMI .3435 (8.725) at 1.7116 (43.475),ok
+J,51.180,4.363,Case mouth,SAAMI 2.015 (51.18),ok
+K,51.180,0.000,Axis at case mouth (closes the solid envelope),-,ok
+CHECK,41.503,5.080,Headspace datum D=10.16 must lie on shoulder at x = HS = 41.50,derived: (5.766-5.080)/tan(20) + 39.62,consistency check

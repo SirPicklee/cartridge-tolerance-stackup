@@ -1,0 +1,8 @@
+chain,description,wc_min,wc_max,rss_mean,rss_half,rss_min,rss_max,status
+1_headspace,Chamber HS - cartridge HS (at shoulder datum),-0.1,0.34,0.12,0.1581,-0.0381,0.2781,RISK (interference in RSS too)
+2_mouth_clearance,Case mouth to end of chamber neck (shoulder-referenced),0.18,1.25,0.715,0.3305,0.3845,1.0455,OK (fits even at worst case)
+3_dia_P1,"Diametral clearance, body at base",0.028,0.278,0.153,0.1031,0.0499,0.2561,OK (fits even at worst case)
+3_dia_P2,"Diametral clearance, body at shoulder",0.03,0.28,0.155,0.1031,0.0519,0.2581,OK (fits even at worst case)
+3_dia_H,"Diametral clearance, neck",0.015,0.265,0.14,0.1031,0.0369,0.2431,OK (fits even at worst case)
+3_dia_R1,"Diametral clearance, rim",0.025,0.325,0.175,0.1275,0.0475,0.3025,OK (fits even at worst case)
+3_dia_G1,"Diametral clearance, bullet / throat",0.02,0.15,0.085,0.0472,0.0378,0.1322,OK (fits even at worst case)

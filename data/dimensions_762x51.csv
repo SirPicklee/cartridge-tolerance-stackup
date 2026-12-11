@@ -1,0 +1,17 @@
+part,dim_id,description,nominal_mm,lower_dev_mm,upper_dev_mm,source,note
+cartridge,HS,Headspace (case head to shoulder datum dia. 10.16),41.50,-0.18,0.00,SAAMI 308 WIN cartridge: 1.634 -.007,datum .400 (10.16) - head space dimension
+cartridge,L3,Case length,51.18,-0.51,0.00,SAAMI 308 WIN: 2.015 -.020,
+cartridge,L6,Cartridge overall length (COAL),71.37,-8.12,0.00,SAAMI 308 WIN: 2.490 min - 2.810 max,out of scope (reference only)
+cartridge,P1,Body diameter (base),11.946,-0.20,0.00,SAAMI 308 WIN: .4703; body dia -.008,
+cartridge,P2,Body diameter (shoulder),11.531,-0.20,0.00,SAAMI 308 WIN: .4540; body dia -.008,
+cartridge,H,Neck diameter,8.725,-0.20,0.00,SAAMI 308 WIN: .3435 CYL,general body dia -.008 note applied to neck (interpretation)
+cartridge,R1,Rim diameter,12.01,-0.25,0.00,SAAMI 308 WIN: .473 -.010,
+cartridge,E,Rim thickness,1.37,-0.25,0.00,SAAMI 308 WIN: .054 -.010,
+cartridge,G1,Bullet diameter,7.85,-0.08,0.00,SAAMI 308 WIN: .309 -.003,
+chamber,HS,Headspace (breech face to shoulder datum dia. 10.16),41.40,0.00,0.26,SAAMI 308 WIN chamber: 1.630 min - 1.640 max,
+chamber,D,Shoulder datum to end of case-mouth seat (L3 - HS),10.04,0.00,0.38,SAAMI 308 WIN chamber: 2.025 - 1.630; length tol +.015,L3 and HS cut by the same reamer -> treated as one dimension; real reamer tolerance may be tighter
+chamber,P1,Body diameter (base),11.974,0.00,0.05,SAAMI 308 WIN chamber: .4714; dia +.002,
+chamber,P2,Body diameter (shoulder),11.561,0.00,0.05,SAAMI 308 WIN chamber: .4551; dia +.002,
+chamber,H,Neck diameter,8.740,0.00,0.05,SAAMI 308 WIN chamber: .3442; dia +.002,smaller end of neck (.3442) used
+chamber,R1,Breech diameter,12.035,0.00,0.05,SAAMI 308 WIN chamber: .4738; dia +.002,
+chamber,G1,Throat diameter,7.87,0.00,0.05,SAAMI 308 WIN chamber: .310 CYL; dia +.002,

@@ -1,0 +1,9 @@
+chain,description,wc_min,wc_max,rss_mean,rss_half,rss_min,rss_max,status
+1_headspace,Yatak HS - fişek HS (omuz datumunda),-0.1,0.34,0.12,0.1581,-0.0381,0.2781,RİSK (RSS'te de girişim)
+2_agiz_boslugu,Kovan ağzı ile yatak bölmesi sonu arası (omuz referanslı),-0.08,1.25,0.585,0.3551,0.2299,0.9401,"DİKKAT (WC girişim, RSS OK)"
+3_cap_P1,"Çapsal boşluk, gövde taban",0.03,0.28,0.155,0.1031,0.0519,0.2581,OK (worst-case bile girer)
+3_cap_P2,"Çapsal boşluk, gövde omuz",0.03,0.28,0.155,0.1031,0.0519,0.2581,OK (worst-case bile girer)
+3_cap_H1,"Çapsal boşluk, boyun arka",0.07,0.27,0.17,0.0791,0.0909,0.2491,OK (worst-case bile girer)
+3_cap_H2,"Çapsal boşluk, boyun ön",0.02,0.22,0.12,0.0791,0.0409,0.1991,OK (worst-case bile girer)
+3_cap_R1,"Çapsal boşluk, tırnak",0.02,0.27,0.145,0.1031,0.0419,0.2481,OK (worst-case bile girer)
+3_cap_G1,"Çapsal boşluk, mermi / geçiş konisi",0.02,0.12,0.07,0.0354,0.0346,0.1054,OK (worst-case bile girer)
